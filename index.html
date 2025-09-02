@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Color Extractor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">Color Extractor</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">How it Works</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <img src="1_Yi2R_6LEWdwUhXTP8tf6pA.jpg" alt="Website Banner">
+    <div class="hero-text">
+      <h1>Extract Beautiful Colors from Your Images</h1>
+      <p>Upload an image and our tool will analyze it to extract the top 12 colors with a simple and elegant display.</p>
+      <button id="tryBtn">Try Now</button>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About the Idea</h2>
+    <p>
+      Have you ever wondered what the main colors are in your favorite images?
+      <br><br>
+      <strong>Color Extractor</strong> helps you discover the dominant colors in any uploaded image.  
+      Whether you are a designer, photographer, or just love colors, this tool makes it easy to generate color palettes that fit your needs.
+      <br><br>
+      It's simple: Upload an image → The tool analyzes it → You get the top 12 colors with ready-to-use codes.
+    </p>
+  </section>
+
+  <!-- Upload Section -->
+  <section class="upload">
+    <h2>Try It Yourself</h2>
+    <label for="imageInput" class="custom-file-upload">Choose Image</label>
+    <input type="file" id="imageInput" accept="image/*">
+    <canvas id="canvas" style="display:none;"></canvas>
+    <div id="colors"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 All Rights Reserved | Color mardini
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

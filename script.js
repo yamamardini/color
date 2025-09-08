@@ -96,7 +96,7 @@ imageInput.addEventListener("change", (e) => {
           }, 1000);
         });
       });
-
+// hhh
       colorsContainer.appendChild(colorBox);
     });
   };
